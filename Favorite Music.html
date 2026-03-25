@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+		* {
+			margin: 0;
+		}
+		.navbar {
+			background-color: red;
+			padding: 20px;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+		.container {
+			padding: 100px;
+			background-color: red;
+			margin-top: 10px;
+			display: grid;
+			grid-template-columns: repeat(12, 1fr);
+			grid-template-rows: auto 1fr auto;
+			grid-gap: 10px;
+		}
+
+		@media screen and (max-width: 600px) {
+			.navbar {
+				display: flex;
+				flex-direction: column;
+			}
+
+			.container {
+				display: flex;
+				flex-direction: column;
+				
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="navbar">
+		<div class="logo">
+			<h1>LIFE</h1>
+		</div>
+		<div class="links">
+			<a href="index.html">Home</a>
+			<a href="Places.html">Favorite Music</a>
+			<a href="hobbies.html">Goals</a>
+	
+			
+		</div>
+	</div>
+	
+	</p>
+	<div class="max-w-5xl bg-red-50 mt-4 p-6 border-2 border-solid shadow-md mx-auto">
+			<p class="text-2xl font-bold">Fav Music while Riding</p>
+			<p>When I’m off the road and need a moment of pure inspiration, I always turn to "Let It Go" from Frozen. There’s something about that powerful anthem that matches the freedom I feel on my Aerox, reminding me to leave all my worries behind and just be myself.</p>
+		</div>
+		<div class="max-w-2xl bg-red-50 mt-4 p-6 border-2 border-solid shadow-md mx-auto">
+			<p class="text-2xl font-bold"></p>
+			<p>Nothing beats the nostalgic energy of "Baby" by Justin Bieber when I'm looking for a song that’s pure, catchy fun. It’s a classic anthem that always lifts my mood and reminds me of those early days when my love for great music first started.</p>
+		</div>
+		
+	</div>
+
+	
+	</div>
+
+</body>
+</html>
