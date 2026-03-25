@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+  * {
+    margin: 0;
+  }
+  .navbar {
+    background-color: red;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .container {
+    padding: 100px;
+    background-color: red;
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto 1fr auto;
+    grid-gap: 10px;
+  }
+  @media screen and (max-width: 600px) {
+    .navbar {
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+</style>
+<body>
+  <div class="navbar">
+    <div class="logo flex items-center space-x-3">
+      <h1>LIFE</h1>
+    </div>
+    <div class="links">
+      <a href="index.html" class="mx-2">Home</a>
+      <a href="Places.html" class="mx-2">Favorite Music</a>
+      <a href="hobbies.html" class="mx-2">Goals</a>
+    </div>
+  </div>
+
+ 
+
+ 
+  <div class="max-w-5xl bg-red-50 mt-4 p-6 border-2 border-solid shadow-md mx-auto">
+    <p class="text-2xl font-bold mb-2">ABOUT ME</p>
+    <p>Hey everyone, I’m Josep. If I’m not at home, you’ll probably find me on two wheels. I’m a passionate rider and a travel enthusiast, usually seen exploring new horizons on my Aerox. For me, it’s not just about the destination—it’s about the ride. </p>
+  </div>
+  <div class="max-w-2xl bg-red-50 mt-4 p-6 border-2 border-solid shadow-md mx-auto">
+    <p class="text-2xl font-bold mb-2"></p>
+    <p> I’m Josep, and for me, the road is only half the story. I find my true peace in the garage. There’s a certain kind of therapy in finding the perfect parts for my Aerox and making it my own. Some people go to the spa; I go to the parts shop.</p>
+  </div>
+</body>
+</html>
